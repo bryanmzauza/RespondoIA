@@ -13,9 +13,13 @@ stage is done. `main` always holds the last finished stage.
 | 0.3 Style and context | `stage/0.3-style-context` |
 | 0.4 History | `stage/0.4-history` |
 | 0.5 Media | `stage/0.5-media` |
-| 0.6 Follow mode and automatic suggestions | `stage/0.6-follow` (created when the stage starts) |
+| 0.6 Follow mode and automatic suggestions | `stage/0.6-follow` |
 | 0.7 Local model | `stage/0.7-local-ai` (created when the stage starts) |
-| 0.8 Release | `stage/0.8-release` (created when the stage starts) |
+| 0.8 Speed and ease of use | `stage/0.8-speed` (created when the stage starts) |
+| 0.9 New features | `stage/0.9-features` (created when the stage starts) |
+| 0.10 New look and first-time users | `stage/0.10-visual` (created when the stage starts) |
+| 0.11 Website, account and monthly plan | `stage/0.11-plan` (created when the stage starts) |
+| 1.0 Release | `stage/1.0-release` (created when the stage starts) |
 
 ## 0.1 Core
 
@@ -152,20 +156,85 @@ Exit criteria:
 - with the network off, the app suggests and tries no external call
 - a contact memory is built on the machine on a PC with 8 GB of memory
 
-## 0.8 Release
+## 0.8 Speed and ease of use
 
-- [ ] `server/`: relay for product accounts, no content stored or logged,
-      short-lived tokens, per-account quota
-- [ ] `auth`: account sign-in, own API key as the advanced option
-- [ ] One-screen first run
-- [ ] Complete tray menu
-- [ ] Signed installer and signed updates
-- [ ] Terms of use and privacy policy, pt-BR and en
+- [ ] Show each suggestion as soon as it arrives, with the summary after the
+      suggestions in the reply
+- [ ] Prompt caching for the fixed part of the request: instructions, style,
+      knowledge base and contact memory
+- [ ] Warm the connection and the cache when a chat opens
+- [ ] Leaner requests: measure what history snippets and memory cost in time
+- [ ] Timing report from the log
+- [ ] Panel keys for regenerate and the quick instructions
+- [ ] Learn style from the text actually sent after editing a suggestion
+- [ ] Saved replies offered next to the suggestions
+- [ ] Hours for automatic suggestions
 
 Exit criteria:
 
-- a non-technical person installs, signs in and gets a first suggestion in
-  under 2 minutes
+- the first suggestion shows in half of today's typical time, with no loss in
+  the quality evaluation
+
+## 0.9 New features
+
+- [ ] Improve my text: a hotkey rewrites what you typed in the message box, in
+      your style
+- [ ] Translation under each suggestion when the chat is in another language
+- [ ] Chats waiting for your reply, listed in the tray
+- [ ] Appointments found in the chat
+- [ ] Google Calendar: suggestions take free and busy times into account;
+      events are created only when you click
+
+Exit criteria:
+
+- no event title ever reaches the model
+- no event is created without a click
+- no private contact appears in the list of chats waiting for a reply
+
+## 0.10 New look and first-time users
+
+- [ ] New panel: cards, light and dark theme following Windows, loading
+      animation, visible shortcuts
+- [ ] Icon and brand
+- [ ] New settings: reply length, emoji, default tone
+- [ ] Monthly spend and spend limit in the app
+- [ ] Edit the knowledge base inside the app
+- [ ] Backup and move to another PC, in a password-protected file
+
+Exit criteria:
+
+- a backup restored on another PC brings back style, history and settings
+- a non-technical person edits the knowledge base and checks spending without
+  help
+
+## 0.11 Website, account and monthly plan
+
+- [ ] Project website with plan purchase
+- [ ] `server/`: relay for product accounts, no content stored or logged,
+      short-lived tokens, per-account quota
+- [ ] `auth`: sign-in with Google or an email link
+- [ ] Monthly plan bought on the website; a small free quota
+
+Exit criteria:
+
+- a plan bought on the website works in the app within a minute
+- the server stores no chat content
+- quotas hold
+
+## 1.0 Release
+
+- [ ] Free download on GitHub
+- [ ] Signed installer with automatic updates
+- [ ] One-screen first run with three paths: plan, own API key with a guide
+      to create one, or local model
+- [ ] Complete tray menu
+- [ ] Google verification for the calendar integration
+- [ ] License, terms of use and privacy policy, pt-BR and en
+
+Exit criteria:
+
+- a non-technical person installs and gets a first suggestion in under
+  2 minutes
 
 ## Later
 

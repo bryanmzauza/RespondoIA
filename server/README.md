@@ -1,6 +1,6 @@
 # Relay server
 
-Cloudflare Workers, TypeScript. Planned for stage 0.5.
+Cloudflare Workers, TypeScript. Planned for stage 0.11.
 
 Forwards requests from signed-in users to the model provider so the provider
 key never ships with the app.
