@@ -16,9 +16,10 @@ stage is done. `main` always holds the last finished stage.
 | 0.6 Follow mode and automatic suggestions | `stage/0.6-follow` |
 | 0.7 Local model | `stage/0.7-local-ai` (created when the stage starts) |
 | 0.8 Speed and ease of use | `stage/0.8-speed` (created when the stage starts) |
-| 0.9 New features | `stage/0.9-features` (created when the stage starts) |
-| 0.10 New look and first-time users | `stage/0.10-visual` (created when the stage starts) |
-| 0.11 Website, account and monthly plan | `stage/0.11-plan` (created when the stage starts) |
+| 0.9 Full media | `stage/0.9-full-media` (created when the stage starts) |
+| 0.10 New features | `stage/0.10-features` (created when the stage starts) |
+| 0.11 New look and first-time users | `stage/0.11-visual` (created when the stage starts) |
+| 0.12 Website, account and monthly plan | `stage/0.12-plan` (created when the stage starts) |
 | 1.0 Release | `stage/1.0-release` (created when the stage starts) |
 
 ## 0.1 Core
@@ -175,7 +176,33 @@ Exit criteria:
 - the first suggestion shows in half of today's typical time, with no loss in
   the quality evaluation
 
-## 0.9 New features
+## 0.9 Full media
+
+- [ ] Probe: download voice messages, videos and documents through
+      accessibility, without moving the mouse, and find where the file lands
+- [ ] Download the file when the hotkey is pressed, into a temporary folder
+      deleted right after the suggestion
+- [ ] Voice messages transcribed on the computer, masked and sent as text, up
+      to 5 minutes each
+- [ ] PDF, Word, Excel and text files read on the computer and masked, up to
+      the first 10 pages; scanned PDFs go as page images, under the photo rules
+- [ ] Videos up to 2 minutes as a few frames and the transcript of the sound
+- [ ] Stickers cropped from the window like photos; larger images when the
+      thumbnail is too small
+- [ ] The panel shows the wait and offers a suggestion without the media
+- [ ] One-to-one chats and pending messages only, on the hotkey only (never
+      in follow mode or automatic suggestions), with a setting to turn it off
+
+Exit criteria:
+
+- with fictional voice messages, documents and videos, suggestions use what
+  the media says and never contradict it
+- fictional sensitive data spoken in a voice message or written in a document
+  always leaves masked
+- no file is downloaded for a group, a private contact or a message that is
+  not pending, and no file is left on disk after the suggestion
+
+## 0.10 New features
 
 - [ ] Improve my text: a hotkey rewrites what you typed in the message box, in
       your style
@@ -191,7 +218,7 @@ Exit criteria:
 - no event is created without a click
 - no private contact appears in the list of chats waiting for a reply
 
-## 0.10 New look and first-time users
+## 0.11 New look and first-time users
 
 - [ ] New panel: cards, light and dark theme following Windows, loading
       animation, visible shortcuts
@@ -207,7 +234,7 @@ Exit criteria:
 - a non-technical person edits the knowledge base and checks spending without
   help
 
-## 0.11 Website, account and monthly plan
+## 0.12 Website, account and monthly plan
 
 - [ ] Project website with plan purchase
 - [ ] `server/`: relay for product accounts, no content stored or logged,
